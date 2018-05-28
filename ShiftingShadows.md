@@ -1,1 +1,1 @@
-Welcome to the ShiftingShadows wiki!
+Nothing More, Nothing Less.
